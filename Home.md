@@ -1,1 +1,1 @@
-Welcome to the Raneto wiki!
+[Showcase](https://github.com/gilbitron/Raneto/wiki/Raneto-Showcase)
