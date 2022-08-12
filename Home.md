@@ -1,1 +1,1 @@
-[Showcase](https://github.com/gilbitron/Raneto/wiki/Raneto-Showcase)
+Disabling due to abuse. Moving to README
